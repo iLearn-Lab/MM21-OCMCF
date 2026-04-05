@@ -133,7 +133,7 @@ checkpoints/
 
 ## Dataset / Benchmark
 
-- **Dataset**: [Polyvore](https://drive.google.com/file/d/13-J4fAPZahauaGycw3j_YvbAHO7tOTW5/view?usp=sharing)
+- **Dataset**: [Polyvore](https://drive.google.com/file/d/13-J4fAPZahauaGycw3j_YvbAHO7tOTW5/view?usp=sharing) OR [polyvore-dataset-github](https://github.com/xthan/polyvore-dataset)
 
 Data organization:
 
