@@ -119,7 +119,7 @@ This repository provides the official implementation, pretrained checkpoints, an
 
 ## Checkpoints / Models
 
-- **Pre-trained models**: [Model Link](https://drive.google.com/drive/folders/10tG-AhU3nblgfk7RegWsRtllcmx95uVa)
+- **Pre-trained models**: [Model Link](https://drive.google.com/drive/folders/10tG-AhU3nblgfk7RegWsRtllcmx95uVa) or [HF hub](https://huggingface.co/iLearn-Lab/MM21-OCMCF)
 
 After downloading, please place the files in the following directory:
 
